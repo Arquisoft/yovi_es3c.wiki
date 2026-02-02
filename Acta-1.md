@@ -1,14 +1,14 @@
-Welcome to the yovi_es3c wiki!
+# Reunion 1
 
-Fecha 
+## Fecha 
 > 02‐02‐2026
 
-Asistentes
+## Asistentes
 * Juan Fernández
 * Juan Losada
 * Pablo Pérez
 * Daniel López
 
-Decisiones
+## Decisiones
 * Tener la primera toma de contacto con el proyecto. Echar un vistazo a la estructura de paquetes, al código, etc. En resumen intentar entender el proyecto para en futuras semanas poder empezar a diseñar y desarrollar. [Revisar y comprender el proyecto](https://github.com/Arquisoft/yovi_es3c/issues/1)
 
