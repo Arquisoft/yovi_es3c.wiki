@@ -1,10 +1,10 @@
 
 # Miembros:
 
-* Juan Fernández
-* Juan Losada
-* Pablo Pérez
-* Daniel López
+* Juan Fernández (uo296143@uniovi.es)
+* Juan Losada (uo302850@uniovi.es)
+* Pablo Pérez (uo288816@uniovi.es)
+* Daniel López (uo289510@uniovi.es)
 
 # Reuniones:
 
