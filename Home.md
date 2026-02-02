@@ -6,3 +6,5 @@ Welcome to the yovi_es3c wiki!
 * Juan Losada
 * Pablo Pérez
 * Daniel López
+
+[Acta 1 - 02/02/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-1)
