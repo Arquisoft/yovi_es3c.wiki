@@ -1,7 +1,10 @@
-# Reunion 1
+# Reunión 1
 
 ## Fecha 
 > 02‐02‐2026
+
+## Localización
+> Escuela de Ingeniería Informática.
 
 ## Asistentes
 * Juan Fernández
