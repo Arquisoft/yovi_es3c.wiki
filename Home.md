@@ -1,6 +1,6 @@
 Welcome to the yovi_es3c wiki!
 
-Asistentes
+# Contributors:
 
 * Juan Fernández
 * Juan Losada
