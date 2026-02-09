@@ -7,6 +7,11 @@
 * Daniel López (uo289510@uniovi.es)
 * Mateo Rubio (uo300069@uniovi.es)
 
+# GitHub Pages:
+
+* https://arquisoft.github.io/yovi_es3c/
+
+
 # Reuniones:
 
 * [Acta 1 - 02/02/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-1)
