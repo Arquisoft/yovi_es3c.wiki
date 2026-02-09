@@ -20,7 +20,7 @@
 * Mateo Rubio: [Apartado 5](https://github.com/Arquisoft/yovi_es3c/issues/8)
 
 ### Base de datos
-* Elección de MongoDB como BBDD. [ADR-1](https://github.com/Arquisoft/yovi_es3c/wiki/ADR%E2%80%901)
+* Elección de MongoDB como BBDD [(ADR-1)](https://github.com/Arquisoft/yovi_es3c/wiki/ADR%E2%80%901).
 
 ## Revisión
 * Hemos revisado el funcionamiento de el proyecto base, desplegándolo y entendiendo lo que hace.
