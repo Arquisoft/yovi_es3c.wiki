@@ -10,3 +10,6 @@
 # Reuniones:
 
 [Acta 1 - 02/02/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-1)
+
+
+# ADRs:
