@@ -9,8 +9,8 @@
 
 # Reuniones:
 
-[Acta 1 - 02/02/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-1)
-[Acta 2 - 09/02/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-2)
+* [Acta 1 - 02/02/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-1)
+* [Acta 2 - 09/02/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-2)
 
 # ADRs:
 [ADR 1 - BBDD](https://github.com/Arquisoft/yovi_es3c/wiki/ADR%E2%80%901)
