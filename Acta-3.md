@@ -22,6 +22,8 @@
 * Mateo Rubio: [Apartado 5](https://github.com/Arquisoft/yovi_es3c/issues/8) (De la semana pasada) - 
                [Apartado 10](https://github.com/Arquisoft/yovi_es3c/issues/18) (De la semana pasada) - 
 
+Entre todos conectar las distintas partes de la aplicación.
+
 
 ## Revisión
 * Todos han completado el trabajo menos Mateo.
