@@ -1,4 +1,4 @@
-# ADR 1: MongoDB como Base de Datos
+# MongoDB como Base de Datos
 
 Estado: `Aceptado` 
 
