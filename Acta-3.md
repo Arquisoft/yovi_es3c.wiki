@@ -14,13 +14,13 @@
 
 ## Decisiones
 ### Reparto de apartados de la documentación:
-* Juan Fernández: [Apartado 6](https://github.com/Arquisoft/yovi_es3c/issues/17) - 
-                  [Apartado 11](https://github.com/Arquisoft/yovi_es3c/issues/20) - 
-* Juan Losada: [Apartado 7](https://github.com/Arquisoft/yovi_es3c/issues/15) - 
-* Pablo Pérez: [Apartado 8](https://github.com/Arquisoft/yovi_es3c/issues/16) - 
-* Daniel López: [Apartado 9](https://github.com/Arquisoft/yovi_es3c/issues/19) - 
-* Mateo Rubio: [Apartado 5](https://github.com/Arquisoft/yovi_es3c/issues/8) (de la semana pasada) - 
-               [Apartado 10](https://github.com/Arquisoft/yovi_es3c/issues/18) - 
+* Juan Fernández: [Apartado 6](https://github.com/Arquisoft/yovi_es3c/issues/17) y 
+                  [Apartado 11](https://github.com/Arquisoft/yovi_es3c/issues/20)
+* Juan Losada: [Apartado 7](https://github.com/Arquisoft/yovi_es3c/issues/15) 
+* Pablo Pérez: [Apartado 8](https://github.com/Arquisoft/yovi_es3c/issues/16)  
+* Daniel López: [Apartado 9](https://github.com/Arquisoft/yovi_es3c/issues/19) 
+* Mateo Rubio: [Apartado 5](https://github.com/Arquisoft/yovi_es3c/issues/8) - (de la semana pasada) y 
+               [Apartado 10](https://github.com/Arquisoft/yovi_es3c/issues/18) 
 
 Entre todos conectar las distintas partes de la aplicación.
 
