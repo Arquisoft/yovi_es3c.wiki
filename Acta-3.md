@@ -28,4 +28,4 @@ Entre todos conectar las distintas partes de la aplicación.
 ## Revisión
 * Todos han completado el trabajo menos Mateo.
 * Juan Losada hizó la máquina virtual para el despliegue.
-* El despliegue se ha llevado a cabo correctamente aunque no carga en el vanegador.
+* El despliegue se ha llevado a cabo correctamente aunque no carga en el navegador.
