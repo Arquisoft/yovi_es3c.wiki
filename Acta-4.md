@@ -20,8 +20,8 @@
 * [Crear una primera pantalla con un tablero](https://github.com/Arquisoft/yovi_es3c/issues/41)
 
 ### Arreglos anteriores:
-[Corrección de la documentación apartados 5 y 10](https://github.com/Arquisoft/yovi_es3c/issues/35)
-[Corrección de la documentación apartados 6](https://github.com/Arquisoft/yovi_es3c/issues/37)
+* [Corrección de la documentación apartados 5 y 10](https://github.com/Arquisoft/yovi_es3c/issues/35)
+* [Corrección de la documentación apartados 6](https://github.com/Arquisoft/yovi_es3c/issues/37)
 
 ## Revisión
 * Todos han completado el trabajo, añadir pequeñas correcciones.
