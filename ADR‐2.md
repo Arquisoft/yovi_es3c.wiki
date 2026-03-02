@@ -1,6 +1,6 @@
 # Websockets para la conexión de GameY
 
-Estado: `Aceptado` 
+Estado: `Pendiente` 
 
 Fecha: `2/03/2026`
 
