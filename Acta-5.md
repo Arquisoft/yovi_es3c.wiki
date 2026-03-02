@@ -21,8 +21,8 @@
 * Mateo Rubio - [Hacer que el microservicio de Rust mejore su lógica de juego](https://github.com/Arquisoft/yovi_es3c/issues/46)
 * Juan Losada - [Hacer la API del microservicio de Rust](https://github.com/Arquisoft/yovi_es3c/issues/47)
 
-
-
+## ADRs:
+* [ADR 2 - WebSockets](https://github.com/Arquisoft/yovi_es3c/wiki/ADR%E2%80%902)
 
 ## Revisión
 * Solo Juan Losada y Mateo Rubio han completado totalmente las tareas para esta semana.
