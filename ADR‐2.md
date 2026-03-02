@@ -20,7 +20,7 @@ El microservicio GameY (Rust) debe gestionar partidas de el juego Y de forma int
 
 * Cada partida tendrá un identificador único (GameID) que formará parte de la ruta del socket (ej. ws://game-service/ws/{gameId}).
 
-* El intercambio de información se realizará mediante mensajes JSON, estructurados por tipos de evento (MOVE, GAME_UPDATE, ERROR, etc.).
+* El intercambio de información se realizará mediante mensajes JSON.
 
 ## Justificación
 * Eficiencia en Juegos: Al ser un canal bidireccional abierto, eliminamos la necesidad de que el cliente pregunte constantemente por el estado del juego (polling). Esto reduce drásticamente la carga innecesaria en la red y en el microservicio.
