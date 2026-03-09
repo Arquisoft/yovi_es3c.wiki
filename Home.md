@@ -15,7 +15,7 @@
 * [Acta 3 - 16/02/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-3)
 * [Acta 4 - 23/02/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-4)
 * [Acta 5 - 02/03/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-5)
-* [Acta 6 - 02/03/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-6)
+* [Acta 6 - 09/03/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-6)
 
 
 ## ADRs:
