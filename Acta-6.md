@@ -15,8 +15,8 @@
 ## Decisiones
 ### Reparto de trabajo
 * Juan Fernández - Funcionalidad de las estadísticas, configuración de la partida y tests.
-* Daniel López - Terminar los estilos del tablero, definir estilo de la aplicación.
-* Pablo Pérez - Redirigir, corregir alerts y test.
+* Daniel López - Terminar los estilos del tablero, definir estilo de la aplicación y resumen de partida.
+* Pablo Pérez - [Redirigir / corregir vista login](https://github.com/Arquisoft/yovi_es3c/issues/53) y [test del login](https://github.com/Arquisoft/yovi_es3c/issues/52).
 * Mateo Rubio - Nuevo tipo de bot y que se puedan parametrizar por dificultad.
 * Juan Losada - [Funcionalidad del juego](https://github.com/Arquisoft/yovi_es3c/issues/51)
 
