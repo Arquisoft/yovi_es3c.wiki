@@ -17,7 +17,7 @@
 * Juan Fernández - [Funcionalidad de las estadísticas](https://github.com/Arquisoft/yovi_es3c/issues/54), [configuración de la partida](https://github.com/Arquisoft/yovi_es3c/issues/55) y [tests](https://github.com/Arquisoft/yovi_es3c/issues/56).
 * Daniel López - [Terminar los estilos del tablero y la aplicación](https://github.com/Arquisoft/yovi_es3c/issues/59) y [resumen de partida](https://github.com/Arquisoft/yovi_es3c/issues/57).
 * Pablo Pérez - [Redirigir / corregir vista login](https://github.com/Arquisoft/yovi_es3c/issues/53) y [test del login](https://github.com/Arquisoft/yovi_es3c/issues/52).
-* Mateo Rubio - Nuevo tipo de bot y que se puedan parametrizar por dificultad.
+* Mateo Rubio - [Nuevo tipo de bot y que se puedan parametrizar por dificultad](https://github.com/Arquisoft/yovi_es3c/issues/58).
 * Juan Losada - [Funcionalidad del juego](https://github.com/Arquisoft/yovi_es3c/issues/51)
 
 
