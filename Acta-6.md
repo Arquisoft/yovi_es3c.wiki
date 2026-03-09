@@ -23,4 +23,4 @@
 
 ## Revisión
 * Respecto a la semana pasada decidimos cancelar la decisión arquitectónica del uso de websockets y mantener el propuesto de API Rest con los bots.
-* Cancelada la issue #47 por lo mismo, al no usar websockets esto es innecesario.
+* Cancelada la issue [#47](https://github.com/Arquisoft/yovi_es3c/issues/47) por lo mismo, al no usar websockets esto es innecesario.
