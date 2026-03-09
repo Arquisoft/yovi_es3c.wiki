@@ -14,11 +14,11 @@
 
 ## Decisiones
 ### Reparto de trabajo
-* Juan Fernández - 
-* Daniel López - 
-* Pablo Pérez - 
+* Juan Fernández - Funcionalidad de las estadísticas, configuración de la partida y tests.
+* Daniel López - Terminar los estilos del tablero, definir estilo de la aplicación.
+* Pablo Pérez - Redirigir, corregir alerts y test.
 * Mateo Rubio - 
-* Juan Losada - 
+* Juan Losada - [Funcionalidad del juego](https://github.com/Arquisoft/yovi_es3c/issues/51)
 
 
 ## Revisión
