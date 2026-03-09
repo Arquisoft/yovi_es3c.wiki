@@ -1,6 +1,6 @@
 # Websockets para la conexión de GameY
 
-Estado: `Pendiente` 
+Estado: `Cancelada` / por comunicación API Rest
 
 Fecha: `2/03/2026`
 
