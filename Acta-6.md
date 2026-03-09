@@ -17,7 +17,7 @@
 * Juan Fernández - Funcionalidad de las estadísticas, configuración de la partida y tests.
 * Daniel López - Terminar los estilos del tablero, definir estilo de la aplicación.
 * Pablo Pérez - Redirigir, corregir alerts y test.
-* Mateo Rubio - 
+* Mateo Rubio - Nuevo tipo de bot y que se puedan parametrizar por dificultad.
 * Juan Losada - [Funcionalidad del juego](https://github.com/Arquisoft/yovi_es3c/issues/51)
 
 
