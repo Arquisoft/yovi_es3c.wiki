@@ -4,6 +4,8 @@ Estado: `Cancelada` / por comunicación API Rest
 
 Fecha: `2/03/2026`
 
+**Justificación de cancelación**: Hemos decidido cancelar esta decisión por simplicidad de la aplicación y por falta de tiempo.
+
 ## Contexto
 El microservicio GameY (Rust) debe gestionar partidas de el juego Y de forma interactiva. Al diseñar la comunicación entre la webapp y este servicio, se identificó la necesidad de un sistema que soporte:
 
