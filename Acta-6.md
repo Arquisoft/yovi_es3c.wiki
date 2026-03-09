@@ -13,6 +13,7 @@
 * Daniel López
 
 ## Decisiones
+* Hemos decidido seguir una nomenclatura común para los nombres de las ramas en git [ADR-3](https://github.com/Arquisoft/yovi_es3c/wiki/ADR%E2%80%903)
 ### Reparto de trabajo
 * Juan Fernández - [Funcionalidad de las estadísticas](https://github.com/Arquisoft/yovi_es3c/issues/54), [configuración de la partida](https://github.com/Arquisoft/yovi_es3c/issues/55) y [tests](https://github.com/Arquisoft/yovi_es3c/issues/56).
 * Daniel López - [Terminar los estilos del tablero y la aplicación](https://github.com/Arquisoft/yovi_es3c/issues/59) y [resumen de partida](https://github.com/Arquisoft/yovi_es3c/issues/57).
