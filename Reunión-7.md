@@ -14,11 +14,12 @@
 
 ### Reparto de trabajo
 * Juan Fernández - [Funcionalidad de las estadísticas](https://github.com/Arquisoft/yovi_es3c/issues/54), [configuración de la partida](https://github.com/Arquisoft/yovi_es3c/issues/55) y [tests](https://github.com/Arquisoft/yovi_es3c/issues/56).
-* Daniel López - .
-* Pablo Pérez - .
+* Daniel López - [resumen de partida](https://github.com/Arquisoft/yovi_es3c/issues/57).
+* Pablo Pérez -  [Apoyar con la funcionalidad de las estadísticas](https://github.com/Arquisoft/yovi_es3c/issues/54).
 * Mateo Rubio - .
-* Juan Losada - .
+* Juan Losada - [Apoyar con la configuración de la partida](https://github.com/Arquisoft/yovi_es3c/issues/55).
 
 
 ## Revisión
-* Tareas completadas a excepción de [Funcionalidad de las estadísticas](https://github.com/Arquisoft/yovi_es3c/issues/54), [configuración de la partida](https://github.com/Arquisoft/yovi_es3c/issues/55) y [tests](https://github.com/Arquisoft/yovi_es3c/issues/56)
+* Todas las tareas completadas a excepción de [Funcionalidad de las estadísticas](https://github.com/Arquisoft/yovi_es3c/issues/54), [configuración de la partida](https://github.com/Arquisoft/yovi_es3c/issues/55) y [tests](https://github.com/Arquisoft/yovi_es3c/issues/56)
+* Revisar que se puede loguear cuando ya estas logueado
