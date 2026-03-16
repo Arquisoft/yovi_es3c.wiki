@@ -16,13 +16,14 @@
 * [Acta 4 - 23/02/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-4)
 * [Acta 5 - 02/03/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-5)
 * [Acta 6 - 09/03/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-6)
-* [Acta 7 - 14/03/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-7)
-* [Acta 8 - 15/03/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-7)
+* [Acta 7 - 14/03/2026 (Telemática)](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-7)
+* [Acta 8 - 15/03/2026 (Telemática)](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-7)
 
 
 ## ADRs:
 * [ADR 1 - BBDD](https://github.com/Arquisoft/yovi_es3c/wiki/ADR%E2%80%901)
 * [ADR 2 - WebSockets (**CANCELADA**)](https://github.com/Arquisoft/yovi_es3c/wiki/ADR%E2%80%902)
+* [ADR 3 - Nombramiento de las ramas (**CANCELADA**)](https://github.com/Arquisoft/yovi_es3c/wiki/)
 
 
 ## Documentación (Github Pages):
