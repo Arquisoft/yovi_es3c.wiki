@@ -36,5 +36,9 @@ Daniel López pasará a desarrollar más tareas y pruebas del backend de la apli
 La idea general detrás de esta redistribución es equilibrar la carga de trabajo más uniformemente entre todos los miembros del equipo y permitir que los miembros del equipo no se queden encasillados en un tipo de funcionalidad especifica.
 
 
-## Asignación de tareas
-* 
+## Asignación de tareas para la próxima semana
+* Juan Losada: Implementación del bot de Montecarlo
+* Juan Fernández: Tests del dashboard
+* Daniel López: Pantalla resumen del juego (pantalla y tests)
+* Pablo Pérez: API Play
+* Mateo Rubio: Tests del juego
