@@ -23,7 +23,7 @@
 ## ADRs:
 * [ADR 1 - BBDD](https://github.com/Arquisoft/yovi_es3c/wiki/ADR%E2%80%901)
 * [ADR 2 - WebSockets (**CANCELADA**)](https://github.com/Arquisoft/yovi_es3c/wiki/ADR%E2%80%902)
-* [ADR 3 - Nombramiento de las ramas (**CANCELADA**)](https://github.com/Arquisoft/yovi_es3c/wiki/)
+* [ADR 3 - Nombramiento de las ramas en git](https://github.com/Arquisoft/yovi_es3c/wiki/ADR%E2%80%903)
 
 
 ## Documentación (Github Pages):
