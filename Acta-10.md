@@ -29,6 +29,6 @@ La idea general detrás de esta redistribución es equilibrar la carga de trabaj
 ## Asignación de tareas para la próxima semana
 * Juan Losada: Realizar test e2e del login.
 * Juan Fernández: Realizar test e2e del juego.
-* Daniel López: Realizar test e2e del registro.
+* Daniel López: Realizar test e2e del registro y del diálogo.
 * Pablo Pérez: Permitir jugar como invitado, refactorizar los users y realizar la documentación de la API.
 * Mateo Rubio: Despliegue y tests del juego (semana pasada) y realizar ranking de jugadores.
