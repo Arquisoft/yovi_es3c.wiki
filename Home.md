@@ -20,7 +20,7 @@
 * [Acta 8 - 15/03/2026 (Telemática)](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-8)
 * [Acta 9 - 16/03/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-9)
 * [Acta 10 - 23/03/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-10)
-* [Acta 11 - 30/03/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-11)
+* [Acta 11 - 30/03/2026 (Telemática)](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-11)
 * [Acta 12 - 06/04/2026](https://github.com/Arquisoft/yovi_es3c/wiki/Acta-12)
 
 
