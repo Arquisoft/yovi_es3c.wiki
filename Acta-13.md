@@ -31,5 +31,5 @@
 * Juan Losada: [Actualizar el openapi para incluir los posibles bots del /play y añadir los endpoints de users](https://github.com/Arquisoft/yovi_es3c/issues/130)
 * Juan Fernández: [Revisar la accesibilidad](https://github.com/Arquisoft/yovi_es3c/issues/137)
 * Daniel López: [Que se pueda ver el tablero al acabar una partida (Cerrar y abrir el diálogo)](https://github.com/Arquisoft/yovi_es3c/issues/141)
-* Pablo Pérez: [Revisar los css del header](https://github.com/Arquisoft/yovi_es3c/issues/140)
-* Mateo Rubio: [Puntuación en función del nivel de dificultad](https://github.com/Arquisoft/yovi_es3c/issues/139)
+* Pablo Pérez: [Revisar los css del header](https://github.com/Arquisoft/yovi_es3c/issues/140) y [Actualizar los readme de cada microservicio](https://github.com/Arquisoft/yovi_es3c/issues/132)
+* Mateo Rubio: [Puntuación en función del nivel de dificultad](https://github.com/Arquisoft/yovi_es3c/issues/139) y [Corregir la documentación (Puntos repetidos, revisar en general, etc...)](https://github.com/Arquisoft/yovi_es3c/issues/131)
