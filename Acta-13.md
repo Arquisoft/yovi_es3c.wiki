@@ -14,7 +14,9 @@
 * Mateo Rubio
 
 ## Funcionalidades planteadas
-* Actualizar el openapi.yaml para incluir los endpoints de users
+* Actualizar el openapi para incluir los endpoints de users
+* Actualizar el openapi para incluir los posibles bots del /pla
+* Corregir la documentación (Puntos repetidos, revisar en general, etc...)
 * Implementar multijugador local
 * Internacionalizar la aplicación
 * Sugerir movimientos
