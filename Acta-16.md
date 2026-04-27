@@ -1,4 +1,4 @@
-# Reunión 15
+# Reunión 16
 
 ## Fecha 
 > 27-04-2026
@@ -9,7 +9,6 @@
 ## Asistentes
 * Juan Losada
 * Juan Fernández
-* Daniel López
 * Pablo Pérez
 * Mateo Rubio
 
@@ -17,4 +16,5 @@
 En esta clase se nos impartieron las guías para realizar la presentación final de la asignatura. 
 
 ## Distribución
-* Todos los miembros revisarán y prepararán la presentación
+* Todos los miembros revisarán los estilos y prepararán la presentación. 
+
